@@ -1,0 +1,21 @@
+package layout
+
+import "github.com/lsig/personal_website/view/components"
+
+templ Base() {
+    <html lang="en">
+        <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="https://unpkg.com/htmx.org@1.9.10" integrity="sha384-D1Kt99CQMDuVetoL1lrYwg5t+9QdHe7NLX/SoJYkXDFfX37iInKRy5xLSi8nO7UC" crossorigin="anonymous"></script>
+        <script src="/static/js/toggle.js"></script>
+        <link rel="stylesheet" href="/static/css/styles.css" />
+        <title>Document</title>
+        </head>
+        <body>
+            @components.Navbar()
+            <main id="content"></main>
+            <footer id="footer"></footer>
+        </body>
+    </html>
+}
