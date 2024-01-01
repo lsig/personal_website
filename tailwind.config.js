@@ -9,6 +9,6 @@ module.exports = {
         require("@tailwindcss/typography"),
     ],
     corePlugins: {
-    preflight: true,
-  }
+        preflight: true,
+    },
 };

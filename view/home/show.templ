@@ -4,9 +4,5 @@ import "github.com/lsig/personal_website/model"
 import "github.com/lsig/personal_website/view/components"
 
 templ Show(home model.Home) {
-        <h1>Hello {home.Title} from the home page</h1>    
-        @components.Input(components.InputProps{
-            Typ: "email",
-            Name: "Logi",
-        })
+        @components.Jumbotron()
 }
