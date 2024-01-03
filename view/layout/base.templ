@@ -12,10 +12,10 @@ templ Base() {
         <link rel="stylesheet" href="/static/css/styles.css" />
         <title>Document</title>
         </head>
-        <body>
+        <body class="bg-white dark:bg-gray-900">
             @components.Navbar()
             <main id="content"></main>
-            <footer id="footer"></footer>
+            @components.Footer()
         </body>
     </html>
 }
