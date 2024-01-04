@@ -3,7 +3,6 @@ document.addEventListener("DOMContentLoaded", function () {
         '[data-collapse-toggle="navbar-default"]',
     );
     const menu = document.getElementById("navbar-default");
-    console.log("hello");
 
     toggleButton.addEventListener("click", function () {
         menu.classList.toggle("hidden");
