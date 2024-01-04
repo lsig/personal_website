@@ -36,7 +36,7 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var3 := `I and a team of interns developed a One-time password authenticator for Windows using Python and Pyside6. The application can read QR-codes containing the OTP's.  `
+		templ_7745c5c3_Var3 := `I and a team of interns developed a One-time password authenticator for Windows using Python and Pyside6.`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var3)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -63,7 +63,7 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var6 := `Developed this website using Go, Templ and HTMX and deployed it with AWS. I used Tailwind CLI for the styling and Flowbite. I decided I wanted to use as little javascript as possible.`
+		templ_7745c5c3_Var6 := `Developed this website using Go, Templ and HTMX and deployed it with AWS. I used Tailwind CLI for the styling and Flowbite.`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var6)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -90,7 +90,7 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var9 := `Developed and todo site using Rust as the backend and React for the frontend. The site us SQL and the sqlx Rust Crate for storage. The project was among the top 5 in the class.`
+		templ_7745c5c3_Var9 := `Developed and todo site using Rust as the backend and React for the frontend. The site us SQL and the sqlx Rust Crate for storage.`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var9)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -117,7 +117,7 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var12 := `I was apart of undergraduate research team determined to find a more efficient way of finetuning BERT models for low-resource languages. Standerdizing answers spans was our main focus.`
+		templ_7745c5c3_Var12 := `I was apart of undergraduate research team determined to find a more efficient way of finetuning BERT models for low-resource languages.`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var12)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
