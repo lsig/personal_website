@@ -12,6 +12,16 @@ module.exports = {
                     to: { opacity: 1 },
                 },
             },
+            dropShadow: {
+                glow: [
+                    "0 0px 20px rgba(125, 211, 252, 0.35)",
+                    "0 0px 65px rgba(125, 211, 252, 0.2)",
+                ],
+            },
+            boxShadow: {
+                "top-glow": "0 -5px 10px -5px rgba(125, 211, 252, 0.5)",
+                "border-glow": "0 0 10px rgba(125, 211, 252, 0.5)",
+            },
         },
     },
     plugins: [

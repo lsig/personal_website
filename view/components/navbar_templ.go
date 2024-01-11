@@ -23,7 +23,7 @@ func Navbar() templ.Component {
 			templ_7745c5c3_Var1 = templ.NopComponent
 		}
 		ctx = templ.ClearChildren(ctx)
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("<nav class=\"bg-white border-b border-gray-200 dark:bg-gray-900 dark:border-gray-700\"><span class=\"hidden overflow-hidden h-0 w-0\" hx-get=\"/home\" hx-target=\"#content\" hx-trigger=\"load\"></span><div class=\"max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4\"><a href=\"#\" hx-get=\"/home\" hx-target=\"#content\" class=\"flex items-center space-x-3 rtl:space-x-reverse\"><span class=\"self-center text-2xl font-semibold whitespace-nowrap dark:text-white\">")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("<nav hx-get=\"/home\" hx-target=\"#content\" hx-trigger=\"load\" class=\"bg-white border-b border-gray-200 dark:bg-gray-900 dark:border-gray-700\"><div class=\"max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4\"><a href=\"#\" hx-get=\"/home\" hx-target=\"#content\" class=\"flex items-center space-x-3 rtl:space-x-reverse\"><span class=\"self-center text-2xl font-semibold whitespace-nowrap dark:text-white\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}

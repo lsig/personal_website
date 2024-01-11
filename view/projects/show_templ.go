@@ -23,16 +23,124 @@ func Show() templ.Component {
 			templ_7745c5c3_Var1 = templ.NopComponent
 		}
 		ctx = templ.ClearChildren(ctx)
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("<h1>")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("<div hx-get=\"/projects/1\" hx-target=\"#project\" hx-trigger=\"load\" hx-swap=\"outerHTML\" class=\"flex mx-32\"><!--")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var2 := `Welcome to projects`
+		templ_7745c5c3_Var2 := ` Left Menu `
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var2)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</h1>")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("--><aside class=\"md:w-1/4 p-4\"><h2 class=\"p-4 my-4 bg-white text-blue-500 font-semibold border-y-2 border-y-blue-200 opacity-75 dark:text-white dark:bg-gray-900 dark:border-y-blue-700\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var3 := `CHOOSE PROJECT`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var3)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</h2><ul><li hx-get=\"/projects/1\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-800 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var4 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var4)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/2\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var5 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var5)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/3\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var6 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var6)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/4\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var7 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var7)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/5\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var8 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var8)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/6\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var9 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var9)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/7\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var10 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var10)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/8\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var11 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var11)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/9\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var12 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var12)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/10\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var13 := `Item 1`
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var13)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li></ul></aside><!--")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Var14 := ` Right Details Section `
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var14)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("--><div id=\"project\" class=\"w-3/4 p-4 mt-4\"></div></div>")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}

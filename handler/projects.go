@@ -5,8 +5,8 @@ import (
 	"github.com/lsig/personal_website/view/projects"
 )
 
-type ProjectHandler struct{}
+type ProjectsHandler struct{}
 
-func (p ProjectHandler) HandleProjectShow(c echo.Context) error {
+func (p ProjectsHandler) HandleProjectsShow(c echo.Context) error {
 	return render(c, projects.Show())
 }
