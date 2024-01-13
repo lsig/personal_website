@@ -1,6 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
     content: ["./view/**/*.templ", "./view/components/*.templ"],
+    darkMode: 'class',
     theme: {
         extend: {
             animation: {

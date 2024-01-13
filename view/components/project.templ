@@ -2,7 +2,7 @@ package components
 
 import "github.com/lsig/personal_website/model"
 
-templ Project(props model.ProjectProps) {
+templ Project2(props model.ProjectProps) {
     <div id="project" class="w-3/4 p-4 mt-4">
             <div class="w-full p-4 bg-white border-y rounded-lg shadow sm:p-8 dark:bg-gray-800 dark:border-gray-700">
                 <h5 class="mb-4 text-center text-3xl font-bold text-gray-900 dark:text-white">{ props.Title }</h5>
@@ -37,5 +37,66 @@ templ Project(props model.ProjectProps) {
                     </a>
                 </div>
             </div>
+    </div>
+}
+
+templ Project(props model.ProjectProps) {
+    <div id="project" class="w-3/4 grid grid-cols-4 gap-4 p-4 mt-4">
+        <!-- Video/Picture Div -->
+        <div class="col-span-3">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/i-QHTHni5S0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+
+        <!-- Another Div/Box (25%) -->
+        <div class="col-span-1">
+            <div class="w-full h-80 p-6 bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
+                <h5 class="mb-2 text-2xl font-semibold tracking-tight text-center text-gray-900 dark:text-white">Stack</h5>
+                <ul class="max-w-md space-y-1 text-gray-500 list-none list-inside dark:text-gray-400">
+                    <li class="p-2 hover:bg-gray-700 text-center">
+                        CircuitPython
+                    </li>
+                    <li class="p-2 hover:bg-gray-700 text-center">
+                        Adafruit
+                    </li>
+                    <li class="p-2 hover:bg-gray-700 text-center">
+                        Git
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom Div (100%) -->
+        <div class="col-span-4">
+            <div class="text-sm font-medium text-center text-gray-500 border-b border-gray-200 rounded-t-lg bg-gray-50 dark:border-gray-700 dark:text-gray-400 dark:bg-gray-800">
+                <ul class="flex flex-wrap -mb-px border-b-2 border-b-gray-200 dark:border-gray-700" id="defaultTab" data-tabs-toggle="#defaultTabContent" role="tablist">
+                    <li class="me-2">
+                        <div href="#intro" class="tab inline-block p-4 text-blue-600 border-b-2 border-blue-600 rounded-t-lg active dark:text-blue-500 dark:border-blue-500" onclick="showContent(this)">Introduction</div>
+                    </li>
+                    <li class="me-2">
+                        <div href="#tech" class="tab inline-block p-4 border-b-2 border-transparent rounded-t-lg hover:text-gray-600 hover:border-gray-300 dark:hover:text-gray-300" onclick="showContent(this)">Tech Stack</div>
+                    </li>
+                    <li class="me-2">
+                        <div href="#conclusion" class="tab inline-block p-4 border-b-2 border-transparent rounded-t-lg hover:text-gray-600 hover:border-gray-300 dark:hover:text-gray-300" onclick="showContent(this)">Conclusion</div>
+                    </li>
+                </ul>
+                <div id="defaultTabContent">
+                    <div class="p-4 bg-white rounded-lg md:p-8 dark:bg-gray-800" id="intro" role="tabpanel" aria-labelledby="about-tab">
+                        <p class="mb-3 text-left text-gray-500 dark:text-gray-400">{ props.Introduction }</p>
+                    </div>
+                    <div class="hidden p-4 bg-white rounded-lg md:p-8 dark:bg-gray-800" id="tech" role="tabpanel" aria-labelledby="tech-tab">
+                        <p class="mb-3 text-left text-gray-500 dark:text-gray-400">In a nutshell, I'm a tech enthusiast who loves to tinker with codes and scripts, blending creativity with logic. Whether it's securing a network, developing a web app, or diving into the intricacies of operating systems, I'm always up for the challenge. I believe in the power of a good coffee, a strong community, and the never-ending pursuit of learning!</p>
+                    </div>
+                    <div class="hidden p-4 bg-white rounded-lg md:p-8 dark:bg-gray-800" id="conclusion" role="tabpanel" aria-labelledby="conclusion-tab">
+                        <p class="mb-3 text-left text-gray-500 dark:text-gray-400">{ props.Conclusion }</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-span-4 flex justify-center">
+          <a href={ props.Link } target="_blank" class="mt-4 inline-block px-6 py-2 text-white bg-blue-500 rounded-full hover:bg-blue-600 focus:outline-none">
+             { props.ButtonText }
+          </a>
+        </div>
+
     </div>
 }
