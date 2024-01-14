@@ -1,7 +1,5 @@
 package model
 
-import "github.com/a-h/templ"
-
 type ProjectProps struct {
 	Title        string
 	Introduction string
@@ -9,7 +7,7 @@ type ProjectProps struct {
 	Item_two     string
 	Item_three   string
 	Conclusion   string
-	Link         templ.SafeURL
+	Link         string
 	ButtonText   string
 }
 

@@ -11,10 +11,12 @@ func main() {
 
 	baseHandler := handler.BaseHandler{}
 	homeHandler := handler.HomeHandler{}
+	aboutHandler := handler.AboutHandler{}
 	projectsHandler := handler.ProjectsHandler{}
 	projectHandler := handler.ProjectHandler{}
 	app.GET("/", baseHandler.HandleBaseShow)
 	app.GET("/home", homeHandler.HandleHomeShow)
+	app.GET("/about", aboutHandler.HandleAboutShow)
 	app.GET("/projects", projectsHandler.HandleProjectsShow)
 	app.GET("/projects/:id", projectHandler.HandleProjectShow)
 	app.Start(":3000")
