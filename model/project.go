@@ -58,10 +58,9 @@ var Projects = []ProjectProps{
 		Size:         "2 developer",
 		Enjoyment:    "7.6",
 		Conclusion:   "This project was not just about putting together a DIY RC car; it was an adventurous dive into the realm of cyber-physical systems, where I got to marry my coding skills with real-world physical interactions. It's like building a mini self-driving car, but cooler because it can chase other RC cars!",
-		Link:         "http://localhost:3000/static/docs/RC_Rover.pdf",
+		Link:         "https://logis.dev/static/docs/RC_Rover.pdf",
 		Video:        "https://www.youtube.com/embed/i-QHTHni5S0",
 		ButtonText:   "View Paper",
-		//TODO: change link when site is deployed
 	},
 	{
 		Title:        "Portfolio Website Development - Go, Echo, Templ, and HTMX",
@@ -104,7 +103,7 @@ var Projects = []ProjectProps{
 		Size:         "3 researchers",
 		Enjoyment:    "9.1",
 		Conclusion:   "The research underscores the pivotal role of data quality, rather than mere quantity, in the development of question-answering (QA) models for low-resource languages. It demonstrates that standardizing data significantly enhances the effectiveness of these models. This finding is particularly crucial for languages with limited resources, where the quality of data can have a more pronounced impact on the performance of QA systems. This research advocates for a focused approach toward data curation and consistency in the field of language technology.",
-		Link:         "http://localhost:3000/static/docs/RUQuAD.pdf",
+		Link:         "https://logis.dev/static/docs/RUQuAD.pdf",
 		Video:        "https://www.loom.com/embed/3d6ba4a36c9246d0b9f53cbc13e403b1?sid=903e2403-4f8a-4ca3-b752-11a44346d095",
 		ButtonText:   "View Paper",
 	},

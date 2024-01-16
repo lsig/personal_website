@@ -5,9 +5,7 @@ import "github.com/lsig/personal_website/model"
 templ Project(props model.ProjectProps) {
     <div id="project" class="w-3/4 grid grid-cols-4 gap-4 p-4 mt-4">
         <!-- Video/Picture Div -->
-        <div class="col-span-3">
-            <iframe class="w-full h-full" src={ props.Video } title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        </div>
+        <iframe class="col-span-3 w-full h-full" src={ props.Video } title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
         <!-- Another Div/Box (25%) -->
         <div class="col-span-1">

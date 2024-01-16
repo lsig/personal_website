@@ -95,7 +95,7 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"http://localhost:3000/static/docs/CV.pdf\" target=\"_blank\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"http://logis.dev/static/docs/CV.pdf\" target=\"_blank\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
