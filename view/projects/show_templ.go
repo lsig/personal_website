@@ -41,11 +41,11 @@ func Show() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</h2><ul><li hx-get=\"/projects/1\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-800 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</h2><ul><li hx-get=\"/projects/1\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var4 := `Skills`
+		templ_7745c5c3_Var4 := `Full-Stack Web App`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var4)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -54,7 +54,7 @@ func Show() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var5 := `Full-Stack Web App`
+		templ_7745c5c3_Var5 := `Practical AI`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var5)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -63,7 +63,7 @@ func Show() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var6 := `Practical AI`
+		templ_7745c5c3_Var6 := `Robot`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var6)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -72,7 +72,7 @@ func Show() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var7 := `Robot`
+		templ_7745c5c3_Var7 := `Portfolio Website`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var7)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -81,7 +81,7 @@ func Show() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var8 := `Item 1`
+		templ_7745c5c3_Var8 := `Microservices`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var8)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -90,44 +90,8 @@ func Show() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var9 := `Item 1`
+		templ_7745c5c3_Var9 := `AI Research`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var9)
-		if templ_7745c5c3_Err != nil {
-			return templ_7745c5c3_Err
-		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/7\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
-		if templ_7745c5c3_Err != nil {
-			return templ_7745c5c3_Err
-		}
-		templ_7745c5c3_Var10 := `Item 1`
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var10)
-		if templ_7745c5c3_Err != nil {
-			return templ_7745c5c3_Err
-		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/8\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
-		if templ_7745c5c3_Err != nil {
-			return templ_7745c5c3_Err
-		}
-		templ_7745c5c3_Var11 := `Item 1`
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var11)
-		if templ_7745c5c3_Err != nil {
-			return templ_7745c5c3_Err
-		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/9\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
-		if templ_7745c5c3_Err != nil {
-			return templ_7745c5c3_Err
-		}
-		templ_7745c5c3_Var12 := `Item 1`
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var12)
-		if templ_7745c5c3_Err != nil {
-			return templ_7745c5c3_Err
-		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</li><li hx-get=\"/projects/10\" hx-target=\"#project\" hx-swap=\"outerHTML\" class=\"p-2 my-1 bg-gradient-to-r from-white to-blue-300 text-blue-700 font-semibold opacity-75 hover-gradient dark:text-white dark:bg-gradient-to-r dark:from-gray-900 dark:to-blue-700 dark:hover:from-gray-900 dark:hover:to-blue-500\">")
-		if templ_7745c5c3_Err != nil {
-			return templ_7745c5c3_Err
-		}
-		templ_7745c5c3_Var13 := `Item 1`
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var13)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
@@ -135,8 +99,8 @@ func Show() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var14 := ` Right Details Section `
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var14)
+		templ_7745c5c3_Var10 := ` Right Details Section `
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var10)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}

@@ -27,7 +27,7 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var2 := `Keystrike Authenticator`
+		templ_7745c5c3_Var2 := `About`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var2)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -36,12 +36,12 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var3 := `I and a team of interns developed a One-time password authenticator for Windows using Python and Pyside6.`
+		templ_7745c5c3_Var3 := `Delve into the essence of Logi Sigurðarson, I promise you this page is definitely worth the visit!`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var3)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"#\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"#\" hx-get=\"/about\" hx-target=\"#content\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
@@ -54,7 +54,7 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var5 := `Digital Portfolio website`
+		templ_7745c5c3_Var5 := `Projects`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var5)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -63,12 +63,12 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var6 := `Developed this website using Go, Templ and HTMX and deployed it with AWS. I used Tailwind CLI for the styling and Flowbite.`
+		templ_7745c5c3_Var6 := `These projects reveal my technical proficiency and the tools I choose to work with. Also, you'll learn that I love trying new things out.`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var6)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"#\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"#\" hx-get=\"/projects\" hx-target=\"#content\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
@@ -81,7 +81,7 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var8 := `Databases Final Project`
+		templ_7745c5c3_Var8 := `Curriculum Vitae`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var8)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -90,12 +90,12 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var9 := `Developed and todo site using Rust as the backend and React for the frontend. The site us SQL and the sqlx Rust Crate for storage.`
+		templ_7745c5c3_Var9 := `CV or Resume (potato or potato), here you can find my career highlights, academic career, and an overview of my projects and technologies in a PDF format.`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var9)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"#\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"http://localhost:3000/static/docs/CV.pdf\" target=\"_blank\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
@@ -108,7 +108,7 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var11 := `Finetuning a QA BERT model`
+		templ_7745c5c3_Var11 := `Contact`
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var11)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
@@ -117,12 +117,12 @@ func Cards() templ.Component {
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		templ_7745c5c3_Var12 := `I was apart of undergraduate research team determined to find a more efficient way of finetuning BERT models for low-resource languages.`
+		templ_7745c5c3_Var12 := `Here you can find a link to my social (which can also be found at the bottom of the page), Github, LinkedIn, Mail, or Discord, whatever your preference is we can have a chat. `
 		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString(templ_7745c5c3_Var12)
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"#\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</p><a href=\"#\" hx-get=\"/contact\" hx-target=\"#content\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}

@@ -23,6 +23,9 @@ module.exports = {
                 "top-glow": "0 -5px 10px -5px rgba(125, 211, 252, 0.5)",
                 "border-glow": "0 0 10px rgba(125, 211, 252, 0.5)",
             },
+            fontFamily: {
+        sans: ['Hanke Grotesk', 'sans-serif'],
+      },
         },
     },
     plugins: [
