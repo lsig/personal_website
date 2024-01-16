@@ -1,7 +1,7 @@
 package projects 
 
 templ Show() {
-  <div hx-get="/projects/1" hx-target="#project" hx-trigger="load" hx-swap="outerHTML" class="flex mx-32">
+  <div hx-get="/projects/1" hx-target="#project" hx-trigger="load" hx-swap="outerHTML" class="flex flex-col md:flex-row md:mx-32">
         <!-- Left Menu -->
         <aside class="md:w-1/4 p-4">
             <h2 class="p-4 my-4 bg-white text-blue-500 font-semibold border-y-2 border-y-blue-200 opacity-75 dark:text-white dark:bg-gray-900 dark:border-y-blue-700">CHOOSE PROJECT</h2>
@@ -16,7 +16,7 @@ templ Show() {
         </aside>
 
         <!-- Right Details Section -->
-        <div id="project" class="w-3/4 p-4 mt-4">
+        <div id="project" class="md:w-3/4 p-4 mt-4">
         </div>
   </div>
 }

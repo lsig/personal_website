@@ -23,7 +23,7 @@ func Show() templ.Component {
 			templ_7745c5c3_Var1 = templ.NopComponent
 		}
 		ctx = templ.ClearChildren(ctx)
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("<div class=\"flex flex-col justify-center mx-64\"><img class=\"h-auto max-w-xs mx-auto mt-12\" src=\"/static/images/logi3.JPG\" alt=\"image description\"><h2 class=\"p-4 text-3xl text-black text-center dark:text-white\">")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("<div class=\"flex flex-col justify-center md:mx-64\"><img class=\"h-auto max-w-xs mx-auto mt-12\" src=\"/static/images/logi3.JPG\" alt=\"image description\"><h2 class=\"p-4 text-3xl text-black text-center dark:text-white\">")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}

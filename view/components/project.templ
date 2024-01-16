@@ -3,12 +3,12 @@ package components
 import "github.com/lsig/personal_website/model"
 
 templ Project(props model.ProjectProps) {
-    <div id="project" class="w-3/4 grid grid-cols-4 gap-4 p-4 mt-4">
+    <div id="project" class="md:w-3/4 md:grid md:grid-cols-4 md:gap-4 p-4 mt-4">
         <!-- Video/Picture Div -->
-        <iframe class="col-span-3 w-full h-full" src={ props.Video } title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <iframe class="col-span-4 md:col-span-3 w-full h-full overflow-hidden" src={ props.Video } title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
         <!-- Another Div/Box (25%) -->
-        <div class="col-span-1">
+        <div class="hidden md:block md:col-span-1">
             <div class="w-full h-80 p-6 bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
                 <h5 class="mb-2 text-2xl font-semibold tracking-tight text-center text-gray-900 dark:text-white">Metrics</h5>
                 <ul class="space-y-4 text-left text-gray-500 dark:text-gray-400">
@@ -42,7 +42,7 @@ templ Project(props model.ProjectProps) {
 
 
         <!-- Bottom Div (100%) -->
-        <div class="col-span-4">
+        <div class="hidden md:block md:col-span-4">
             <div class="text-sm font-medium text-center text-gray-500 border-b border-gray-200 rounded-t-lg bg-gray-50 dark:border-gray-700 dark:text-gray-400 dark:bg-gray-800">
                 <ul class="flex flex-wrap -mb-px border-b-2 border-b-gray-200 dark:border-gray-700" id="defaultTab" data-tabs-toggle="#defaultTabContent" role="tablist">
                     <li class="me-2">
@@ -78,7 +78,7 @@ templ Project(props model.ProjectProps) {
                 </div>
             </div>
         </div>
-        <div class="col-span-4 flex justify-center">
+        <div class="hidden md:col-span-4 md:flex md:justify-center">
           <a href={ templ.URL(props.Link) } target="_blank" class="mt-4 inline-block px-6 py-2 text-white bg-blue-500 rounded-full hover:bg-blue-600 focus:outline-none">
              { props.ButtonText }
           </a>
