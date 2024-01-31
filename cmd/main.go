@@ -2,11 +2,15 @@ package main
 
 import (
 	"github.com/labstack/echo/v4"
+	"github.com/labstack/echo/v4/middleware"
 	"github.com/lsig/personal_website/handler"
 )
 
 func main() {
 	app := echo.New()
+	app.Use(middleware.Logger())
+	app.Use(middleware.Recover())
+
 	app.Static("/static", "static")
 
 	baseHandler := handler.BaseHandler{}
@@ -21,5 +25,5 @@ func main() {
 	app.GET("/projects", projectsHandler.HandleProjectsShow)
 	app.GET("/projects/:id", projectHandler.HandleProjectShow)
 	app.GET("/contact", contactHandler.HandleContactShow)
-	app.Start(":3000")
+	app.Logger.Fatal(app.Start(":3000"))
 }
