@@ -39,7 +39,7 @@ jobs:
           chmod 600 ~/.ssh/key
 
           # Deploy files
-          rsync -avz -e "ssh -i ~/.ssh/key -o StrictHostKeyChecking=no" \
+          rsync -avz -e "ssh -v -i ~/.ssh/key -o StrictHostKeyChecking=no" \
             --delete \
             main static/ \
             ubuntu@$HOST:/home/ubuntu/server/
