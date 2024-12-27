@@ -35,15 +35,15 @@ jobs:
         run: |
           # Setup SSH
           mkdir -p ~/.ssh
-          echo "$EC2_SSH_KEY" > ~/.ssh/key
+          echo "$SSH_KEY" > ~/.ssh/key
           chmod 600 ~/.ssh/key
 
           # Deploy files
           rsync -avz -e "ssh -i ~/.ssh/key -o StrictHostKeyChecking=no" \
             --delete \
             main static/ \
-            ubuntu@$EC2_HOST:/home/ubuntu/server/
+            ubuntu@$HOST:/home/ubuntu/server/
 
           # Restart service
-          ssh -i ~/.ssh/key -o StrictHostKeyChecking=no ubuntu@$EC2_HOST \
+          ssh -i ~/.ssh/key -o StrictHostKeyChecking=no ubuntu@$HOST\
             'sudo systemctl restart logis'
