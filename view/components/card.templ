@@ -1,17 +1,21 @@
 package components
 
+import "fmt"
+
 type CardData struct {
 	Title       string
 	Description string
 	Link        string
 	HxGet       string
 	IsExternal  bool
-	delay       string
+	Delay       string
 }
 
 templ card(data CardData) {
 	<div
-		class="flex flex-col justify-between h-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-8 md:p-12 transition opacity-0 ease-in duration-700 delay-1000 transform -translate-x-full blur-sm card"
+		class={ templ.Classes(`flex flex-col justify-between h-full bg-gray-50 dark:bg-gray-800 border border-gray-200
+	dark:border-gray-700 rounded-lg p-8 md:p-12`, fmt.Sprintf(`transition opacity-0 ease-in duration-700 delay-%s
+	-translate-x-full blur-sm card`, data.Delay)) }
 	>
 		<h2 class="text-gray-900 dark:text-white text-3xl md:text-xl lg:text-2xl font-semibold mb-2">
 			{ data.Title }
