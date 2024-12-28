@@ -26,7 +26,55 @@ func Cards() templ.Component {
 			templ_7745c5c3_Var1 = templ.NopComponent
 		}
 		ctx = templ.ClearChildren(ctx)
-		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("<section class=\"bg-white dark:bg-gray-900 px-12 py-8 border-y border-gray-200 dark:border-gray-700\"><div class=\"grid md:grid-cols-4 gap-8\"><div class=\"flex flex-col justify-between h-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-8 md:p-12 transition opacity-0 ease-in duration-700 delay-1000 transform -translate-x-full blur-sm card\"><h2 class=\"text-gray-900 dark:text-white text-3xl md:text-xl lg:text-2xl font-semibold mb-2\">About</h2><p class=\"text-lg font-normal text-gray-500 dark:text-gray-400 mb-4\">Delve into the essence of Logi Sigurðarson, I promise you this page is definitely worth the visit!</p><a href=\"#\" hx-get=\"/about\" hx-target=\"#content\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">Read more <svg class=\"w-3.5 h-3.5 ms-2 rtl:rotate-180\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 14 10\"><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M1 5h12m0 0L9 1m4 4L9 9\"></path></svg></a></div><div class=\"flex flex-col justify-between h-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-8 md:p-12 transition opacity-0 ease-in duration-700 delay-700 transform -translate-x-full blur-sm card\"><h2 class=\"text-gray-900 dark:text-white text-3xl md:text-xl lg:text-2xl font-semibold mb-2\">Projects</h2><p class=\"text-lg font-normal text-gray-500 dark:text-gray-400 mb-4\">These projects reveal my technical proficiency and the tools I choose to work with. Also, you'll learn that I love trying new things out.</p><a href=\"#\" hx-get=\"/projects\" hx-target=\"#content\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">Read more <svg class=\"w-3.5 h-3.5 ms-2 rtl:rotate-180\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 14 10\"><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M1 5h12m0 0L9 1m4 4L9 9\"></path></svg></a></div><div class=\"flex flex-col justify-between h-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-8 md:p-12 transition opacity-0 ease-in duration-700 delay-500 transform -translate-x-full blur-sm card\"><h2 class=\"text-gray-900 dark:text-white text-3xl md:text-xl lg:text-2xl font-semibold mb-2\">Curriculum Vitae</h2><p class=\"text-lg font-normal text-gray-500 dark:text-gray-400 mb-4\">CV or Resume (potato or potato), here you can find my career highlights, academic career, and an overview of my projects and technologies in a PDF format.</p><a href=\"http://logis.dev/static/docs/CV.pdf\" target=\"_blank\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">Read more <svg class=\"w-3.5 h-3.5 ms-2 rtl:rotate-180\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 14 10\"><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M1 5h12m0 0L9 1m4 4L9 9\"></path></svg></a></div><div class=\"flex flex-col justify-between h-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg p-8 md:p-12 transition opacity-0 ease-in duration-700 delay-200 transform -translate-x-full blur-sm card\"><h2 class=\"text-gray-900 dark:text-white text-3xl md:text-xl lg:text-2xl font-semibold mb-2\">Contact</h2><p class=\"text-lg font-normal text-gray-500 dark:text-gray-400 mb-4\">Here you can find a link to my social (which can also be found at the bottom of the page), Github, LinkedIn, Mail, or Discord, whatever your preference is we can have a chat. </p><a href=\"#\" hx-get=\"/contact\" hx-target=\"#content\" class=\"text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center\">Read more <svg class=\"w-3.5 h-3.5 ms-2 rtl:rotate-180\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 14 10\"><path stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M1 5h12m0 0L9 1m4 4L9 9\"></path></svg></a></div></div></section>")
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("<section class=\"bg-white dark:bg-gray-900 px-12 py-8 border-y border-gray-200 dark:border-gray-700\"><div class=\"grid md:grid-cols-4 gap-8\">")
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Err = card(CardData{
+			Title: "About",
+			Description: `Delve into the essence of Logi Sigurðarson, I promise you this page is definitely worth the
+        visit!`,
+			Link:  "#",
+			HxGet: "/about",
+			delay: "1000",
+		}).Render(ctx, templ_7745c5c3_Buffer)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Err = card(CardData{
+			Title: "Projects",
+			Description: `These projects reveal my technical proficiency and the tools I choose to work with. Also, you'll
+        learn that I love trying new things out.`,
+			Link:  "#",
+			HxGet: "/projects",
+			delay: "700",
+		}).Render(ctx, templ_7745c5c3_Buffer)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Err = card(CardData{
+			Title: "Curriculum Vitae",
+			Description: `CV or Resume (potato or potato), here you can find my career highlights, academic career, and an
+        overview of my projects and technologies in a PDF format.`,
+			Link:       "http://logis.dev/static/docs/CV.pdf",
+			IsExternal: true,
+			delay:      "500",
+		}).Render(ctx, templ_7745c5c3_Buffer)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		templ_7745c5c3_Err = card(CardData{
+			Title: "Contact",
+			Description: `Here you can find a link to my social (which can also be found at the bottom of the page), Github,
+        LinkedIn, Mail, or Discord, whatever your preference is we can have a chat.`,
+			Link:  "#",
+			HxGet: "/contact",
+			delay: "200",
+		}).Render(ctx, templ_7745c5c3_Buffer)
+		if templ_7745c5c3_Err != nil {
+			return templ_7745c5c3_Err
+		}
+		_, templ_7745c5c3_Err = templ_7745c5c3_Buffer.WriteString("</div></section>")
 		if templ_7745c5c3_Err != nil {
 			return templ_7745c5c3_Err
 		}
