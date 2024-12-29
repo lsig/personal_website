@@ -51,7 +51,7 @@ jobs:
           # Deploy files
           rsync -avz -e "ssh -v -i ~/.ssh/key -o StrictHostKeyChecking=no" \
             --delete \
-            main static/ \
+            main static \
             ubuntu@$HOST:/home/ubuntu/server/
 
           # Restart service
