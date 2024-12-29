@@ -1,9 +1,11 @@
 package components
 
+import "github.com/lsig/personal_website/model"
+
 templ Cards() {
 	<section class="bg-white dark:bg-gray-900 px-12 py-8 border-y border-gray-200 dark:border-gray-700">
 		<div class="grid md:grid-cols-4 gap-8">
-			@card(CardData{
+			@card(model.CardData{
 				Title: "About",
 				Description: `Delve into the essence of Logi Sigurðarson, I promise you this page is definitely worth
 		the
@@ -12,7 +14,7 @@ templ Cards() {
 				HxGet: "/about",
 				Delay: "1000",
 			})
-			@card(CardData{
+			@card(model.CardData{
 				Title: "Projects",
 				Description: `These projects reveal my technical proficiency and the tools I choose to work with. Also,
 		you'll
@@ -21,7 +23,7 @@ templ Cards() {
 				HxGet: "/projects",
 				Delay: "700",
 			})
-			@card(CardData{
+			@card(model.CardData{
 				Title: "Curriculum Vitae",
 				Description: `CV or Resume (potato or potato), here you can find my career highlights, academic career,
 		and an
@@ -30,7 +32,7 @@ templ Cards() {
 				IsExternal: true,
 				Delay:      "500",
 			})
-			@card(CardData{
+			@card(model.CardData{
 				Title: "Contact",
 				Description: `Here you can find a link to my social (which can also be found at the bottom of the page),
 		Github,

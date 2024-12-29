@@ -1,75 +1,72 @@
 package components
 
-import "fmt"
+import (
+	"fmt"
+	"github.com/lsig/personal_website/model"
+)
 
-type CardData struct {
-	Title       string
-	Description string
-	Link        string
-	HxGet       string
-	IsExternal  bool
-	Delay       string
-}
-
-templ card(data CardData) {
+templ card(data model.CardData) {
 	<div
-		class={ templ.Classes(`flex flex-col justify-between h-full bg-gray-50 dark:bg-gray-800 border border-gray-200
-	dark:border-gray-700 rounded-lg p-8 md:p-12`, fmt.Sprintf(`transition opacity-0 ease-in duration-700 delay-%s
-	-translate-x-full blur-sm card`, data.Delay)) }
+		class={ templ.Classes(`card bg-gray-50 dark:bg-gray-800 shadow-xl`, fmt.Sprintf(`transition opacity-0 ease-in
+	duration-700 delay-%s -translate-x-full blur-sm`, data.Delay)) }
 	>
-		<h2 class="text-gray-900 dark:text-white text-3xl md:text-xl lg:text-2xl font-semibold mb-2">
-			{ data.Title }
-		</h2>
-		<p class="text-lg font-normal text-gray-500 dark:text-gray-400 mb-4">
-			{ data.Description }
-		</p>
-		if data.IsExternal {
-			<a
-				href={ templ.URL(data.Link) }
-				target="_blank"
-				class="text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center"
-			>
-				Read more
-				<svg
-					class="w-3.5 h-3.5 ms-2 rtl:rotate-180"
-					aria-hidden="true"
-					xmlns="http://www.w3.org/2000/svg"
-					fill="none"
-					viewBox="0 0 14 10"
-				>
-					<path
-						stroke="currentColor"
-						stroke-linecap="round"
-						stroke-linejoin="round"
-						stroke-width="2"
-						d="M1 5h12m0 0L9 1m4 4L9 9"
-					></path>
-				</svg>
-			</a>
-		} else {
-			<a
-				href={ templ.URL(data.Link) }
-				hx-get={ data.HxGet }
-				hx-target="#content"
-				class="text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center"
-			>
-				Read more
-				<svg
-					class="w-3.5 h-3.5 ms-2 rtl:rotate-180"
-					aria-hidden="true"
-					xmlns="http://www.w3.org/2000/svg"
-					fill="none"
-					viewBox="0 0 14 10"
-				>
-					<path
-						stroke="currentColor"
-						stroke-linecap="round"
-						stroke-linejoin="round"
-						stroke-width="2"
-						d="M1 5h12m0 0L9 1m4 4L9 9"
-					></path>
-				</svg>
-			</a>
-		}
+		<div class="card-body">
+			<h2 class="card-title text-gray-900 dark:text-white text-3xl md:text-xl lg:text-2xl font-semibold mb-2">
+				{ data.Title }
+			</h2>
+			<p class="text-lg font-normal text-gray-500 dark:text-gray-400 mb-4">
+				{ data.Description }
+			</p>
+			<div class="card-actions justify-end">
+				if data.IsExternal {
+					<a
+						href={ templ.URL(data.Link) }
+						target="_blank"
+						class="text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center"
+					>
+						Read more
+						<svg
+							class="w-3.5 h-3.5 ms-2 rtl:rotate-180"
+							aria-hidden="true"
+							xmlns="http://www.w3.org/2000/svg"
+							fill="none"
+							viewBox="0 0 14 10"
+						>
+							<path
+								stroke="currentColor"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								stroke-width="2"
+								d="M1 5h12m0 0L9 1m4 4L9 9"
+							></path>
+						</svg>
+					</a>
+				} else {
+					<a
+						href={ templ.URL(data.Link) }
+						hx-get={ data.HxGet }
+						hx-target="#content"
+						class="text-blue-600 dark:text-blue-500 hover:underline font-medium text-lg inline-flex items-center"
+					>
+						Read more
+						<svg
+							class="w-3.5 h-3.5 ms-2 rtl:rotate-180"
+							aria-hidden="true"
+							xmlns="http://www.w3.org/2000/svg"
+							fill="none"
+							viewBox="0 0 14 10"
+						>
+							<path
+								stroke="currentColor"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+								stroke-width="2"
+								d="M1 5h12m0 0L9 1m4 4L9 9"
+							></path>
+						</svg>
+					</a>
+				}
+			</div>
+		</div>
 	</div>
 }
