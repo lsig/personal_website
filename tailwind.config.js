@@ -12,13 +12,13 @@ module.exports = {
         pulse: "pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
         typing: "typing 2s steps(20), blink .7s step-end infinite alternate",
         "type-command1": "typing 1s steps(20)",
-        "type-command2": "typing 1s steps(20) 2s", // Start typing after block appears
-        "type-command3": "typing 1s steps(20) 5s", // Start typing after previous block finishes
-        "reveal-line1": "fadeIn 0.5s ease-in 1s forwards",
-        "reveal-block2": "fadeIn 0.1s ease-in 2s forwards",
-        "reveal-line2": "fadeIn 0.5s ease-in 3.5s forwards", // After command2 typing
-        "reveal-block3": "fadeIn 0.1s ease-in 5s forwards",
-        "reveal-line3": "fadeIn 0.5s ease-in 6.5s forwards", // After command3 typing
+        "type-command2": "typing 1s steps(20) 1.5s", // Start typing after block appears
+        "type-command3": "typing 1s steps(20) 4s", // Start typing after previous block finishes
+        "reveal-line1": "fadeIn 0.1s linear 0.4s forwards",
+        "reveal-block2": "fadeIn 0.1s ease-in 1.5s forwards",
+        "reveal-line2": "fadeIn 0.1s ease-in 2s forwards", // After command2 typing
+        "reveal-block3": "fadeIn 0.1s ease-in 4s forwards",
+        "reveal-line3": "fadeIn 0.1s ease-in 5.5s forwards", // After command3 typing
         blink: "blink .7s step-end infinite alternate",
       },
       keyframes: {
