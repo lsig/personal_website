@@ -60,8 +60,8 @@ func Cards() templ.Component {
 			return templ_7745c5c3_Err
 		}
 		templ_7745c5c3_Err = card(model.CardData{
-			Title: "Curriculum Vitae",
-			Description: `CV or Resume (potato or potato), here you can find my career highlights, academic career,
+			Title: "Resume",
+			Description: `Here you can find my career highlights, academic career,
 		and an
 		overview of my projects and technologies in a PDF format.`,
 			Link:       "http://logis.dev/static/docs/CV.pdf",
