@@ -6,11 +6,33 @@ module.exports = {
     extend: {
       animation: {
         fade: "fadeIn 1.5s ease-in-out",
+        "fade-in": "fadeIn 1s ease-in",
+        "fade-in-delayed": "fadeIn 1s ease-in 0.5s forwards",
+        gradient: "gradient 3s ease infinite",
+        pulse: "pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        typing: "typing 2s steps(20), blink .7s step-end infinite alternate",
       },
       keyframes: {
         fadeIn: {
           from: { opacity: 0 },
           to: { opacity: 1 },
+        },
+        gradient: {
+          "0%, 100%": {
+            "background-size": "200% 200%",
+            "background-position": "left center",
+          },
+          "50%": {
+            "background-size": "200% 200%",
+            "background-position": "right center",
+          },
+        },
+        typing: {
+          from: { width: "0" },
+          to: { width: "70%" },
+        },
+        blink: {
+          "50%": { borderColor: "transparent" },
         },
       },
       dropShadow: {
