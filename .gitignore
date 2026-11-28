@@ -26,3 +26,4 @@ node_modules/
 
 # Generated site
 dist/
+tailwindcss
