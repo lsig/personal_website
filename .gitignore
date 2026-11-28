@@ -23,3 +23,6 @@ go.work
 .DS_Store
 
 node_modules/
+
+# Generated site
+dist/
