@@ -54,9 +54,6 @@ func main() {
 	if err := copyDir("static", filepath.Join(*out, "static")); err != nil {
 		log.Fatal(err)
 	}
-	if err := os.WriteFile(filepath.Join(*out, "CNAME"), []byte("logis.dev\n"), 0o644); err != nil {
-		log.Fatal(err)
-	}
 	log.Printf("site written to %s", *out)
 
 	if *serve != "" {
