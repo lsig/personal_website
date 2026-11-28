@@ -32,8 +32,6 @@ jobs:
         run: |
           npm ci
           go install github.com/a-h/templ/cmd/templ@v0.3.819
-          curl -sLo tailwindcss https://github.com/tailwindlabs/tailwindcss/releases/download/v3.4.17/tailwindcss-linux-x64
-          chmod +x tailwindcss
 
       - name: Build site
         run: make build

@@ -7,4 +7,4 @@ run: generate-css
 	@go run ./cmd/build -serve :3000
 
 generate-css:
-	@./tailwindcss -i static/css/input.css -o ./static/css/styles.css --minify
+	@npx tailwindcss -i static/css/input.css -o ./static/css/styles.css --minify
