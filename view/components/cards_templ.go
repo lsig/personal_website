@@ -41,7 +41,7 @@ func Cards() templ.Component {
 		the
 		visit!`,
 			Link:  "#",
-			HxGet: "/about",
+			HxGet: "/about.html",
 			Delay: "1000",
 		}).Render(ctx, templ_7745c5c3_Buffer)
 		if templ_7745c5c3_Err != nil {
@@ -53,7 +53,7 @@ func Cards() templ.Component {
 		you'll
 		learn that I love trying new things out.`,
 			Link:  "#",
-			HxGet: "/projects",
+			HxGet: "/projects.html",
 			Delay: "700",
 		}).Render(ctx, templ_7745c5c3_Buffer)
 		if templ_7745c5c3_Err != nil {
@@ -64,7 +64,7 @@ func Cards() templ.Component {
 			Description: `Here you can find my career highlights, academic career,
 		and an
 		overview of my projects and technologies in a PDF format.`,
-			Link:       "http://logis.dev/static/docs/CV.pdf",
+			Link:       "/static/docs/CV.pdf",
 			IsExternal: true,
 			Delay:      "500",
 		}).Render(ctx, templ_7745c5c3_Buffer)
@@ -77,7 +77,7 @@ func Cards() templ.Component {
 		Github,
 		LinkedIn, Mail, or Discord, whatever your preference is we can have a chat.`,
 			Link:  "#",
-			HxGet: "/contact",
+			HxGet: "/contact.html",
 			Delay: "200",
 		}).Render(ctx, templ_7745c5c3_Buffer)
 		if templ_7745c5c3_Err != nil {
