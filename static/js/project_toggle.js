@@ -7,7 +7,6 @@ function showContent(clickedLink) {
   contentPanels.forEach((panel) => panel.classList.add("hidden"));
 
   const tabs = document.querySelectorAll(".tab");
-  console.log(tabs);
   tabs.forEach((panel) => {
     panel.classList.remove("text-blue-600");
     panel.classList.remove("dark:text-blue-500");
